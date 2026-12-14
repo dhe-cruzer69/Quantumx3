@@ -31,7 +31,7 @@ jobs:
         run: |
           shopt -s nullglob
           scripts=(scripts/*.sh)
-          if ((${#scripts[@]} == 0)); then
+          if (("${#scripts[@]}" == 0)); then
             echo "No shell scripts found under scripts/"
             exit 1
           fi
@@ -57,6 +57,8 @@ jobs:
         run: >
           docker run -d --name ariex4ops-dashboard
           --read-only
+          --tmpfs /var/cache/nginx:size=16m
+          --tmpfs /var/run:size=8m
           --cap-drop=ALL
           --security-opt no-new-privileges:true
           -p 8080:80
