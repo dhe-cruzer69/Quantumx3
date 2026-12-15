@@ -1,4 +1,4 @@
-# Arise GenOps / ARIEX4OPS — `arise-v9`
+# ARIEXGenOps x3
 
 > **Governed engineering baseline for the ARIEX ecosystem.**
 
