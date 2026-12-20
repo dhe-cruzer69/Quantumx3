@@ -3,12 +3,11 @@ services:
     build:
       context: .
     ports:
-      - "8080:80"
+      - "8080:8080"
     restart: unless-stopped
     read_only: true
     tmpfs:
-      - /var/cache/nginx
-      - /var/run
+      - /tmp:rw,nosuid,nodev,noexec,size=16m,mode=1777
     cap_drop:
       - ALL
     security_opt:
