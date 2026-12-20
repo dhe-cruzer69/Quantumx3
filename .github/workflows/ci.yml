@@ -31,7 +31,7 @@ jobs:
         run: |
           shopt -s nullglob
           scripts=(scripts/*.sh)
-          if ((${#scripts[@]} == 0)); then
+          if (("${#scripts[@]}" == 0)); then
             echo "No shell scripts found under scripts/"
             exit 1
           fi
@@ -59,6 +59,8 @@ jobs:
           --read-only
           --cap-drop=ALL
           --security-opt no-new-privileges:true
+          --tmpfs /var/cache/nginx:rw,nosuid,nodev,noexec,size=16m
+          --tmpfs /var/run:rw,nosuid,nodev,noexec,size=8m
           -p 8080:80
           ariex4ops-dashboard:${{ github.sha }}
       - name: Health check
