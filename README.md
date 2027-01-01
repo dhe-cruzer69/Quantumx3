@@ -5,7 +5,7 @@
 ## Current state — OBSERVED
 
 This repository is the **governance, documentation, configuration-template,
-and verification baseline** for Arise GenOps. It does not currently contain the
+and verification baseline** for Quantumx3. It does not currently contain the
 application packages described by the historical v9-Core documentation.
 
 The historical `packages/cad-automation`, `packages/ai-agents`,
@@ -49,7 +49,7 @@ stateDiagram-v2
 ## Repository blueprint
 
 ```text
-arise-v9/
+Quantumx3/
 ├── .arx4/
 ├── .github/
 ├── docs/
